@@ -249,5 +249,7 @@ Staff: floor and groom updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
